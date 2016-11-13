@@ -1,4 +1,4 @@
-{%
+    {%
         embed "MimotoCMS/components/modules/Tabmenu/Tabmenu.twig" with {
             id: 'your_tabmenu_name',
             tabs: [
