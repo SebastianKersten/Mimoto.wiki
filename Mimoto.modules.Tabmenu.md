@@ -1,3 +1,5 @@
+An example on how use the Tabmenu module within Mimoto.CMS:
+
     {%
         embed "MimotoCMS/components/modules/Tabmenu/Tabmenu.twig" with {
             id: 'your_tabmenu_name',
