@@ -75,3 +75,8 @@ function doSomethingOnAdd(data)
     // do something custom
 }
 ```
+
+
+## Mimoto's modules
+
+[Mimoto.modules.Tabmenu](https://github.com/SebastianKersten/Mimoto.Aimless/wiki/Mimoto.modules.Tabmenu)
