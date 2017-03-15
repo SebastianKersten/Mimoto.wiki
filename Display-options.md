@@ -1,5 +1,7 @@
 Mimoto supports the following
 
+On page render and realtime
+
 `When`
 
 If a [collection](https://github.com/SebastianKersten/Mimoto.Aimless/wiki/Property-type:-collection) ...
