@@ -1,7 +1,8 @@
 Mimoto supports the following
 
-Mimoto.showWhenEmpty(‘’)
-Mimoto.hideWhenEmpty(‘’)
+`When`
+
+If a collection
 
 ```
 Mimoto.showWhenEmpty(‘’)
