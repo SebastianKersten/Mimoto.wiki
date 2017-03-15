@@ -2,11 +2,14 @@ Mimoto supports the following
 
 `When`
 
-If a collection
+If a [collection](https://github.com/SebastianKersten/Mimoto.Aimless/wiki/Property-type:-collection)collection 
 
 ```
 Mimoto.showWhenEmpty(‘’)
 Mimoto.hideWhenEmpty(‘’)
+
+Mimoto.showWhenNotEmpty(‘’)
+Mimoto.hideWhenNotEmpty(‘’)
 ```
 
 Mimoto.showWhenEquals(‘type’, ‘regular’)
