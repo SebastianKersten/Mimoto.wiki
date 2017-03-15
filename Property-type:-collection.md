@@ -1,0 +1,1 @@
+A collection is a holder of entities
