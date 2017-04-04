@@ -8,3 +8,4 @@
 * Relation – the reference from entity (parent) to property (child)
 
 ### Momkai specific rules
+https://github.com/SebastianKersten/Mimoto.Base/wiki/Mimoto-documentation
