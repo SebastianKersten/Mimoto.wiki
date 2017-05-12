@@ -1,11 +1,18 @@
 Mimoto supports the following
 
-Check if a property of the entity is empty:
-```
-Mimoto.isEmpty(sPropertyName)
 
-sPropertyName = The name of the property
+
+*Mimoto.isEmpty*
+Check if a property of the entity is empty
+- sPropertyName = The name of the property
+
+Example
 ```
+<div class="regular {% if Mimoto.isEmpty('label') %}special"{% endif %}>
+
+</div>
+```
+
 
 On page render and realtime
 
