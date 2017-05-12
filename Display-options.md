@@ -2,7 +2,7 @@ Mimoto supports the following
 
 
 
-*Mimoto.isEmpty*
+**Mimoto.isEmpty**
 Check if a property of the entity is empty
 - sPropertyName = The name of the property
 
