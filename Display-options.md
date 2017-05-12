@@ -1,5 +1,12 @@
 Mimoto supports the following
 
+Check if a property of the entity is empty:
+```
+Mimoto.isEmpty(sPropertyName)
+
+sPropertyName = The name of the property
+```
+
 On page render and realtime
 
 `When`
