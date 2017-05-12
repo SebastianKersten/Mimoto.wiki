@@ -9,8 +9,8 @@ Check if a property of the entity is empty
 
 Example
 ```
-<div class="regular {% if Mimoto.isEmpty('label') %}special"{% endif %}>
-
+<div class="button {% if Mimoto.isEmpty('label') %}button--empty{% endif %}">
+    Go do it, now!
 </div>
 ```
 
