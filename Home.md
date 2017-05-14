@@ -1,4 +1,4 @@
-# Mimoto.Aimless
+# Mimoto
 Realtime fluid data management by _Sebastian Kersten_ 
 
 This project uses **Aimless**, an _Entity Oriented Programming_ protocol, for creating a live updating interface (with the help of Pusher).
