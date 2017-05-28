@@ -1,8 +1,9 @@
 Mimoto has the built in feature to create and manage user roles. 
 
 to include in this chapter
-- 
-
+- screenshot of admin screen
+- some background info on ACL and user roles
+- user groups?
 
 ```
 {% if Mimoto.user.hasRole('superuser') %}
