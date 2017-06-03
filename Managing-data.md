@@ -12,7 +12,7 @@ Handling data ...
 # Defining the entity
 The examples on this page will create and manipulate an entity called `article' which was created on the `Data structure` of the CMS at `/mimoto.cms/entities`
 
-<insert images of entity structure>
+[[https://github.com/SebastianKersten/Mimoto/blob/master/documentation/images/example_article_strcture.png|alt=Example article structure]]
 
 The following example 
 
