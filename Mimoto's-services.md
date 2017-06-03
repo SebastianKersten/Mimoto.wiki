@@ -35,12 +35,13 @@ Mimoto::service('data')->store($eEntity)
 Deleting data
 ```
 Mimoto::service('data')->delete($eEntity);
-Mimoto::service('data')->delete('article');
+Mimoto::service('data')->delete('article', 3); (to be implemented)
 ```
 _Mimoto automatically garbage collects. Every child element data that was connected to this entity that doesn't have another parent entity will be removed as well._
 
 
-# To implement
+# Publishing an entity (to be implemented)
+For this function to e available, and entity will need to have the `hasDraft` property set
 ```
 Mimoto::service('data')->publish($eEntity);
 or
