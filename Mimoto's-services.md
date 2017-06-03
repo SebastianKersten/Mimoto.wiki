@@ -4,15 +4,45 @@ For programming your own application logic using Mimoto it offers the following 
 *  Output service
 *  Selection service
 
+
 # The data service
 
 Handling data ...
 
-```
-$eNewEntity = Mimoto::service('data')->create($sYourCustomEntityName)
+# Defining the entity
+The examples on this page will create and manipulate an entity called `article' which was created on the `Data structure` of the CMS at `/mimoto.cms/entities`
 
-Mimoto::service('data')->get($sYourCustomEntityName, $nEntityId)
+<insert images of entity structure>
+
+The following example 
+
+## Creating an entity
+Let's start with creating a new `article`
+```
+$eNewEntity = Mimoto::service('data')->create('article')
+```
+
+## Loading an entity
+```
+$eExistingEntity = Mimoto::service('data')->get('article', 3);
 ```
 
 Storing data
-```Mimoto::service('data')->store($eEntity)```
+```
+Mimoto::service('data')->store($eEntity)
+```
+
+Deleting data
+```
+Mimoto::service('data')->delete($eEntity);
+Mimoto::service('data')->delete('article');
+```
+_Mimoto automatically garbage collects. Every child element data that was connected to this entity that doesn't have another parent entity will be removed as well._
+
+
+# To implement
+```
+Mimoto::service('data')->publish($eEntity);
+or
+Mimoto::service('data')->publish('article', 3);
+```
