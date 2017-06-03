@@ -28,33 +28,37 @@ $eExistingEntity = Mimoto::service('data')->get('article', 3);
 ```
 
 ## Selecting entities
+
+### Selection created using the CMS interface, section `selections`:
 ```
-Selection created using the CMS interface, section 'selections':
 $aEntities = Mimoto::service('data')->select('all_my_articles');
+```
 
-or by using Mimoto's selection feature: 
-
+### Selecting by using Mimoto's selection feature: 
+```
 $selection = Mimoto::service('selection')->create();
 
 $selection->setType('article')
 $selection->addValue('type', 'explainer')
 
-$aEntities = Mimoto::service('data')->select('your_selection_name');
+$aEntities = Mimoto::service('data')->select($selection);
+```
 
-or by passing the selection criteria:
-
+### Selecting by passing the selection criteria:
+```
 $aEntities = Mimoto::service('data')->select( ['type' => 'article'] );
 ```
 
-Storing data
+# Storing data
 ```
 Mimoto::service('data')->store($eEntity)
 ```
 
-Deleting data
+# Deleting an entity
 ```
 Mimoto::service('data')->delete($eEntity);
 Mimoto::service('data')->delete('article', 3); (to be implemented)
+Mimoto::service('data')->delete($selection); (to be implemented)
 ```
 _Mimoto automatically garbage collects. Every child element data that was connected to this entity that doesn't have another parent entity will be removed as well._
 
