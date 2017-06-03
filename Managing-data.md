@@ -27,6 +27,25 @@ $eNewEntity = Mimoto::service('data')->create('article')
 $eExistingEntity = Mimoto::service('data')->get('article', 3);
 ```
 
+## Selecting entities
+```
+Selection created using the CMS interface, section 'selections':
+$aEntities = Mimoto::service('data')->select('all_my_articles');
+
+or by using Mimoto's selection feature: 
+
+$selection = Mimoto::service('selection')->create();
+
+$selection->setType('article')
+$selection->addValue('type', 'explainer')
+
+$aEntities = Mimoto::service('data')->select('your_selection_name');
+
+or by passing the selection criteria:
+
+$aEntities = Mimoto::service('data')->select( ['type' => 'article'] );
+```
+
 Storing data
 ```
 Mimoto::service('data')->store($eEntity)
