@@ -1,7 +1,17 @@
 # Mimoto
 Realtime fluid data management by _Sebastian Kersten_ 
 
+# Index
+
+1. [Managing data](https://github.com/SebastianKersten/Mimoto/wiki/Managing-data)
+2. [Selections](https://github.com/SebastianKersten/Mimoto/wiki/Selections)
+
+
+# Notes archive (to cleanup)
+
 This project uses **Aimless**, an _Entity Oriented Programming_ protocol, for creating a live updating interface (with the help of Pusher).
+
+
 
 
 ##### onUpdate
