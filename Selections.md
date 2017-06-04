@@ -39,7 +39,8 @@ $selection->setParentProperty('authors');
 $aEntities = Mimoto::service('data')->select($selection);
 ```
 
-### Selecting an entity with a certain id
+### Selecting all entities with a specific property value
+This example return alle entities of the type `article` when their property `type` is set to the value 'explainer' ('explainer' being one of it's possible options. Others options could for instance be: 'normal', 'storyOfTheDay', 'column', 'interview' etc .. this is all part of your specific project configuration)
 ```
 // init
 $selection = Mimoto::service('selection')->create();
