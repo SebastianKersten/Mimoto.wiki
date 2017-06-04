@@ -1,6 +1,6 @@
 The examples on this page use the `article` entity as described [here](https://github.com/SebastianKersten/Mimoto/wiki/Managing-data#defining-the-entity).
 
-### ``Selecting all entities of a certain type
+### Selecting all entities of a certain type
 ```
 // init
 $selection = Mimoto::service('selection')->create();
