@@ -1,5 +1,5 @@
 # Mimoto
-Realtime fluid data management by _Sebastian Kersten_ 
+An ultra fast, fluid & realtime data management microframework by _Sebastian Kersten_ 
 
 # Index
 
