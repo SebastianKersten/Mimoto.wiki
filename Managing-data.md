@@ -36,11 +36,14 @@ $aEntities = Mimoto::service('data')->select('all_my_articles');
 
 ### Selecting by using Mimoto's selection feature: 
 ```
+// init
 $selection = Mimoto::service('selection')->create();
 
+// setup
 $selection->setType('article')
-$selection->addValue('type', 'explainer')
+$selection->setProperty('type', 'explainer')
 
+// load
 $aEntities = Mimoto::service('data')->select($selection);
 ```
 
