@@ -1,4 +1,4 @@
-# Selecting all entities of a certain type
+### Selecting all entities of a certain type
 ```
 // init
 $selection = Mimoto::service('selection')->create();
@@ -10,7 +10,7 @@ $selection->setType('article')
 $aEntities = Mimoto::service('data')->select($selection);
 ```
 
-# Selecting an entity wit a certain id
+### Selecting an entity with a specific id
 ```
 // init
 $selection = Mimoto::service('selection')->create();
@@ -24,3 +24,38 @@ $aEntities = Mimoto::service('data')->select($selection);
 ```
 _This is basically the same as `Mimoto::service('data')->get(..., ...)` but the result will be an array with the requested entity._
 
+### Selecting an the children of a property of an entity with a certain id
+```
+// init
+$selection = Mimoto::service('selection')->create();
+
+// setup
+$selection->setType('article');
+$selection->setId(3);
+$selection->setParentProperty('authors');
+
+// load
+$aEntities = Mimoto::service('data')->select($selection);
+```
+
+### Selecting an entity with a certain id
+```
+// init
+$selection = Mimoto::service('selection')->create();
+
+// setup
+$selection->setType('article');
+$selection->setProperty('type', 'explainer');
+
+// load
+$aEntities = Mimoto::service('data')->select($selection);
+```
+
+# Using an entity as a source for a selection
+The entity passed as a second parameter with the select method, will be used to extract a possibly missing entity `type` or entity `id`.
+```
+Mimoto::service('data')->select($selection, $entity);
+```
+
+
+When for instance referencing an entity name or property name, Mimoto supports both a human readable name as string, as well as the id of the specific entity or property. We recommend using the name as reference rather than the id to keep your code readable.
