@@ -61,5 +61,28 @@ The entity passed as a second parameter with the select method, will be used to 
 Mimoto::service('data')->select($selection, $entity);
 ```
 
+# Combining rules
+The following example uses two rules to combine two subsets into one selection. Rules behave like an OR in relation to each other (where properties within a rule behave like AND).
+```
+// init
+$selection = Mimoto::service('selection')->create();
+
+// init
+$rule1 = $selection->addRule();
+
+// setup
+$rule1->setType('article');
+$rule1->setProperty('type', 'explainer');
+
+// init
+$rule2 = $selection->addRule();
+
+// setup
+$rule2->setType('article');
+$rule2->setProperty('type', 'column');
+
+// load
+$aEntities = Mimoto::service('data')->select($selection);
+```
 
 When for instance referencing an entity name or property name, Mimoto supports both a human readable name as string, as well as the id of the specific entity or property. We recommend using the name as reference rather than the id to keep your code readable.
