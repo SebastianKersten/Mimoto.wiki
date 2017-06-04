@@ -22,7 +22,8 @@ $selection->setId(3);
 // load
 $aEntities = Mimoto::service('data')->select($selection);
 ```
-_This is basically the same as `Mimoto::service('data')->get(..., ...)` but the result will be an array with the requested entity._
+1) _This is basically the same as `Mimoto::service('data')->get(..., ...)` but the result will be an array with the requested entity._
+2) NOTE - only setting the id and not the type results in an empty selection, because the resulting query `return all items with id=..` doesn't make any sense
 
 ### Selecting an the children of a property of an entity with a certain id
 ```
