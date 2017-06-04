@@ -62,7 +62,10 @@ Mimoto::service('data')->select($selection, $entity);
 ```
 
 # Combining rules
-The following example uses two rules to combine two subsets into one selection. Rules behave like an OR in relation to each other (where properties within a rule behave like AND).
+The following example uses two rules to combine two subsets into one selection. Rules behave like an OR in relation to each other (where properties within a rule behave like AND). The resulting array of this example contains entities of type `article` with either `type=explainer` or `type=column`.
+
+todo - sorting options
+
 ```
 // init
 $selection = Mimoto::service('selection')->create();
