@@ -13,6 +13,13 @@ Install the async job manager *Gearman* from [gearman.org](http://gearman.org)
 
 # Checklist for getting Mimoto to work in your project
 
-- composer install in your project
-- composer install in the vendor/mimoto/momkai
+- composer install in your project root
+- composer install in the `vendor/mimoto/momkai`
 - npm install in `vendor/mimoto/momkai`
+- start `node src/userinterface/app/javascript/realtime.js` from `vendor/mimoto/momkai`
+
+Start Gearman
+- `gearmand -d`
+- start data worker `curl http://mimoto.aimless/mimoto.cms/workers/data`
+- start slack worker (if applicable) `curl http://mimoto.aimless/mimoto.cms/workers/slack`
+- to kill gearman: find with `ps aux | grep gearmand` and `kill -9 <process-id>` from previous command
