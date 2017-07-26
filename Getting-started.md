@@ -9,3 +9,10 @@ _Memcached is used to store as much data as possible into memory for quick loadi
 Install the async job manager *Gearman* from [gearman.org](http://gearman.org)
 ```Find documentation at http://gearman.org/getting-started```
 
+
+
+# Checklist for getting Mimoto to work in your project
+
+- composer install in your project
+- composer install in the vendor/mimoto/momkai
+- npm install in `vendor/mimoto/momkai`
