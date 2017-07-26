@@ -20,6 +20,6 @@ Install the async job manager *Gearman* from [gearman.org](http://gearman.org)
 
 Start Gearman
 - `gearmand -d`
-- start data worker `curl http://mimoto.aimless/mimoto.cms/workers/data`
-- start slack worker (if applicable) `curl http://mimoto.aimless/mimoto.cms/workers/slack`
+- start data worker `curl http://your_domain_name/mimoto.cms/workers/data`
+- start slack worker (if applicable) `curl http://your_domain_name/mimoto.cms/workers/slack`
 - to kill gearman: find with `ps aux | grep gearmand` and `kill -9 <process-id>` from previous command
