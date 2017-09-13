@@ -35,7 +35,7 @@ module.exports.prototype = {
     /**
      * Constructor
      */
-    __construct: function(elFormField, fBroadcast, elInput|aInputElements)
+    __construct: function(elFormField, fBroadcast, elInput)
     {
         // store
         this._elFormField = elFormField;
