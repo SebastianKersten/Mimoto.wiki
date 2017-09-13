@@ -60,3 +60,15 @@ module.exports.prototype = {
 }
 
 ```
+
+## Note on the API of this class
+The type of the third parameter of a custom inputs on initialisation can be either a reference to a single input element (as tagged with `Mimoto.input()`) or an array containing multiple references to the `Mimoto.input()` tagged elements). In practice most fields will have either on or multiple input elements, but rarely this number is changing. And even since most of the time your custom input field will only contain one input element, it felt annoying to always have to get that first one with aInputElements[0] in the case the function always gets an array containing the input elements.
+
+So these two initialisations can occur:
+```
+// one input element
+module.exports = function(elFormField, fBroadcast, elInput)
+
+// multiple input elements
+module.exports = function(elFormField, fBroadcast, aInputElements)
+```
