@@ -7,15 +7,15 @@ channel.onConnected = function() {
 
         }.bind(this);
 
-        channel.onOtherConnected = function(client) {
+        channel.onOtherConnected = function(clientId) {
 
-            Mimoto.log('onOtherConnected');
+            Mimoto.log('onOtherConnected ' + clientId);
 
         }.bind(this);
 
-        channel.onOtherDisconnected = function(client) {
+        channel.onOtherDisconnected = function(clientId) {
 
-            Mimoto.log('onOtherDisconnected');
+            Mimoto.log('onOtherDisconnected ' + clientId);
 
         }.bind(this);
 ```
