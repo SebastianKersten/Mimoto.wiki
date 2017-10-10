@@ -9,26 +9,41 @@ _Actual ready to use code examples for this functionality can be found in the bo
 
 ## Example A - `alsoOnThisPage`
 
-For creating a realtime communication around a specific 
+For creating a realtime communication around a specific instance of an entity, like `article.3`, don't define any property name as the first argument.
 ```
 <div {{ Mimoto.channel('', 'Publisher.alsoOnThisPage') }}></div>
 ```
 
 ## Example B - `isTyping`
 
+For creating a realtime communication around a specific property of an instance of an entity, like `article.3.comments`, pass the name of that property.
 ```
-<input {{ Mimoto.channel('comments', 'Publisher.alsoOnThisPage') }} type="text" />
+<input {{ Mimoto.channel('comments', 'Publisher.isTyping') }} type="text" />
 ```
 
+The javascript methods to used in these two examples are set up similar to the following:
+```
+window.Publisher = {
+    alsoOnThisPage: function(channel) { /* do something */ }
+    isTyping: function(channel) { /* do something */ }
+}
 
+```
 
-
+It's ony
 
 
 ## Methods
 
 ```
 channel.identity(publicData)
+
+In which publicData could be something like:
+{
+    firstName: Mimoto.user.firstName,
+    lastName: Mimoto.user.lastName,
+    avatar: Mimoto.user.avatar
+}
 ```
 _Where `publicData` could by any kind of serialisable data (string, object, array, etc) you want to share to the other clients on this channel_
 
@@ -38,7 +53,11 @@ channel.send('sYourCustomEvent', data)
 Where `sYourCustomEvent` is the event you 
 
 
-## Events
+```
+channel.receive('sYourCustomEvent', function(data, clientId) { /* do something */ } )
+```
+
+# Events
 
 ```
 channel.onConnected = function() {
