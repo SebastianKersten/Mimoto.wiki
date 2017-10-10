@@ -30,7 +30,10 @@ window.Publisher = {
 
 ```
 
-It's ony
+
+# The `channel` object
+
+In the examples above a `channel` object gets passed to your custom Javascript callbacks. Let's zoom in on this, because it's the center of your app's custom realtime communication feature.
 
 
 ## Methods
@@ -76,4 +79,10 @@ channel.onOtherConnected = function(clientId) {
 channel.onOtherDisconnected = function(clientId) {
     Mimoto.log('onOtherDisconnected ' + clientId);
 }.bind(this);
+```
+
+```
+onJoined (if (client.isthisMe) ...)
+onClientJoined.
+onClientLeft.
 ```
