@@ -64,6 +64,11 @@ channel.onConnected = function() {
     Mimoto.log('onSelfConnected');
 }.bind(this);
 
+channel.onOtherIdentified = function(clientId) {
+    Mimoto.log('onOtherIdentified ' + clientId, channel.getUser(clientId));
+}.bind(this);
+
+
 channel.onOtherConnected = function(clientId) {
     Mimoto.log('onOtherConnected ' + clientId);
 }.bind(this);
